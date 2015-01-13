@@ -1,9 +1,5 @@
 # General
 
-### Name of paper here
-* [link](http://www.rawnet.org/2006/rawnet_malone.ps)
-* TODO: Get a PostScript reader
-
 #### Markov Analysis of Selective Repeat Type II Hybrid ARQ Using Block Codes 
 * [pdf](https://github.com/chris-wood/HeteroTrafficModels/blob/master/References/Markov%20Analysis%20of%20Selective%20Repeat%20Type%20II%20Hybrid%20ARQ%20Using%20Block%20Codes.pdf?raw=true)
 * Summary
@@ -23,6 +19,10 @@
 #### A joint parametric prediction model for wireless internet traffic using Hidden Markov Model
 * [link](http://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=6037074)
 * Packet level model of constant/variable bitrate traffic. Looks at combination of packet delay, delay variation, and packet size.
+
+### Modeling the 802.11 Distributed Coordination Function with Heterogeneous Finite Load
+* [link](http://www.rawnet.org/2006/rawnet_malone.ps)
+* Summary
 
 
 # Voice
