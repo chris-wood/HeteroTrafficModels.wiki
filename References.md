@@ -26,11 +26,11 @@
 
 #### Traffic Analysis of the HTTP Protocol over TLS 
 * [link](http://www0.cs.ucl.ac.uk/staff/G.Danezis/papers/TLSanon.pdf)
-* Summary
+* Hidden Markov model of HTTPS traffic. Trained on data, not analytical.
 
 #### Characterizing and Modeling Internet Traffic Dynamics of Cellular Devices 
 * [link](http://www2.research.att.com/~jiawang/Sigmetrics2011-CellularNetworkDevice.pdf)
-* Summary
+* Large scale measurements from actual cell carriers. Zipf-like model to capture application traffic. Markov model to capture internet traffic. 
 
 #### Traffic Analysis Attacks on Skype VoIP Calls 
 * [link](http://engagedscholarship.csuohio.edu/cgi/viewcontent.cgi?article=1108&context=enece_facpub)
