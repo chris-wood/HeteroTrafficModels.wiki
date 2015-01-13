@@ -15,18 +15,29 @@
 #### Markov Models for Network-Behavior Modeling and Anonymization [link](http://www.cs.columbia.edu/~jebara/papers/cucs-029-11.pdf)
 * 
 
-#### 
-* https://research.aston.ac.uk/portal/en/theses/modelling-data-and-voice-traffic-over-ip-networks-using-continuoustime-markov-models(ac0409c9-be09-40d9-ae16-6e515dbb85dc).html
+#### Modelling data and voice traffic over IP networks using continuous-time Markov models [link](https://research.aston.ac.uk/portal/en/theses/modelling-data-and-voice-traffic-over-ip-networks-using-continuoustime-markov-models(ac0409c9-be09-40d9-ae16-6e515dbb85dc).html)
+* 
 
-#### 
-* http://www0.cs.ucl.ac.uk/staff/G.Danezis/papers/TLSanon.pdf
+#### Traffic Analysis of the HTTP Protocol over TLS [link](http://www0.cs.ucl.ac.uk/staff/G.Danezis/papers/TLSanon.pdf)
+* 
 
-#### 
-* http://www2.research.att.com/~jiawang/Sigmetrics2011-CellularNetworkDevice.pdf
+#### Characterizing and Modeling Internet Traffic Dynamics of Cellular Devices [link](http://www2.research.att.com/~jiawang/Sigmetrics2011-CellularNetworkDevice.pdf)
+* 
 
-* http://engagedscholarship.csuohio.edu/cgi/viewcontent.cgi?article=1108&context=enece_facpub
-* http://www.rawnet.org/2006/rawnet_malone.ps
-* http://www3.informatik.uni-wuerzburg.de/TR/tr426.pdf
-* http://search.ieice.org/bin/summary.php?id=e89-d_12_2886
-* http://researchbank.swinburne.edu.au/vital/access/services/Download/swin:11296/SOURCE1
-* http://pam2010.ethz.ch/TMA/papers/TMA2010_p10.pdf
+#### Traffic Analysis Attacks on Skype VoIP Calls [link](http://engagedscholarship.csuohio.edu/cgi/viewcontent.cgi?article=1108&context=enece_facpub)
+* 
+
+#### [link](http://www.rawnet.org/2006/rawnet_malone.ps)
+* 
+
+#### Source Models for Speech Traffic Revisited [link](http://www3.informatik.uni-wuerzburg.de/TR/tr426.pdf)
+* 
+
+#### Analysis and Modeling of Voice over IP Traffic in the Real Network [link](http://search.ieice.org/bin/summary.php?id=e89-d_12_2886)
+* 
+
+#### A Markov Model of Server to Client IP traffic in First Person Shooter Games [link](http://researchbank.swinburne.edu.au/vital/access/services/Download/swin:11296/SOURCE1)
+* 
+
+#### TCP Traffic Classification Using Markov Models [link](http://pam2010.ethz.ch/TMA/papers/TMA2010_p10.pdf)
+* 
