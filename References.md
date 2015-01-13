@@ -23,13 +23,13 @@
 
 ### Modeling the 802.11 Distributed Coordination Function with Heterogeneous Finite Load
 * [pdf](https://github.com/chris-wood/HeteroTrafficModels/blob/master/References/Modeling%20the%20802.11%20Distributed%20Coordination%20Function%20with%20Heterogeneous%20Finite%20Load.pdf?raw=true)
-* Summary
+* Analysis of finite load version of the Bianchi paper. Introduce new 'no packet to transmit' nodes (postbackoff) to the markov chain. Constant probability that there are no packets to transmit. 
 
 
 # Voice
 
 #### Modelling data and voice traffic over IP networks using continuous-time Markov models 
-* [link](https://research.aston.ac.uk/portal/en/theses/modelling-data-and-voice-traffic-over-ip-networks-using-continuoustime-markov-models(ac0409c9-be09-40d9-ae16-6e515dbb85dc).html)
+* [pdf](https://github.com/chris-wood/HeteroTrafficModels/blob/master/References/Modeling%20Data%20and%20Voice%20traffic%20over%20IP%20Networks%20using%20continuous-time%20markov%20models.pdf?raw=true)
 * Begins with 2-state model of traffic, increases in complexity to n-state models with poisson and non-poisson statistics. Gives a gaussian markov model which fits measured IP traffic. Goes over significance of 2nd order density statistics. Provides ON-OFF model for VoIP traffic.
 
 #### Traffic Analysis Attacks on Skype VoIP Calls 
@@ -41,7 +41,7 @@
 * Studies output of different voice codecs, variable/constant bitrate. Creates a 2d memory markov chain to track statistical data.
 
 #### Analysis and Modeling of Voice over IP Traffic in the Real Network 
-* [link](http://search.ieice.org/bin/summary.php?id=e89-d_12_2886)
+* [link](https://github.com/chris-wood/HeteroTrafficModels/blob/master/References/Analysis%20and%20Modeling%20of%20Voice%20over%20IP%20Traffic%20in%20the%20Real%20Network.pdf?raw=true)
 * Summary
 
 
