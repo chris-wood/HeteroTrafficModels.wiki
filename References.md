@@ -90,4 +90,4 @@
 
 #### A Markov Model of Server to Client IP traffic in First Person Shooter Games 
 * [pdf](https://github.com/chris-wood/HeteroTrafficModels/blob/master/References/A%20Markov%20Model%20of%20Server%20to%20Client%20IP%20traffic%20in%20First%20Person%20Shooter%20Games.pdf?raw=true)
-* Summary
+* Games are not tolerant towards packet loss, jitter, or latency. Upstream generally static, downstream is dependant on number of players heavily. Uses Autoregressive markov model of order 1 (AR(1)). Each time interval, client actions either contribute no data or L bytes. Use 2-state markov chain and empirically find the probabilities of these two states, then extrapolate to an N-player game.
