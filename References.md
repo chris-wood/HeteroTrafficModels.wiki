@@ -55,3 +55,27 @@
 #### TCP Traffic Classification Using Markov Models 
 * [link](http://pam2010.ethz.ch/TMA/papers/TMA2010_p10.pdf)
 * Summary
+
+#### A joint parametric prediction model for wireless internet traffic using Hidden Markov Model
+* [link](http://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=6037074)
+* Packet level model of constant/variable bitrate traffic. Looks at combination of packet delay, delay variation, and packet size.
+
+#### Three-dimensional absorbing Markov chain model for video streaming over IEEE 802.11 wireless networks
+* [link](http://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=4711219)
+* Summary
+
+#### A two-level Markov model for packet loss in UDP/IP-based real-time video applications targeting residential users
+* [link](http://www.sciencedirect.com/science/article/pii/S1389128614002205#)
+* Summary
+
+#### A Model for TCP-based Video Streaming
+* [link](http://lass.cs.umass.edu/papers/pdf/TR03-TCP.pdf)
+* Summary
+
+#### Modeling, Simulation and Analysis of Video Streaming Errors in Wireless Wideband Access Networks
+* [link](http://www.springer.com/cda/content/document/cda_downloaddocument/9789400747852-c2.pdf?SGWID=0-0-45-1346475-p174509939)
+* 
+
+#### Modeling an Adaptive-Rate Video-Streaming Service Using Markov-Rewards Models
+* [link](http://sertel.upc.edu/~maguilar/papers_pdf/qshine04.pdf)
+* Summary
