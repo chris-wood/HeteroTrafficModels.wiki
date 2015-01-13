@@ -10,7 +10,7 @@
 
 #### Markov models of internet traffic and a new hierarchical MMPP model 
 * [link](http://www.sciencedirect.com/science/article/pii/S0140366405000824)
-* Contains survey of recent models, focusing on Markov models and criticism of trace based models. Proposes Markov Modulated Poisson Process model layered into a hierarchy of session->flow->packet. Contains 5 tuning parameters to fit different kinds of traffic or fit to specific traces.
+* Contains survey of recent models, focusing on Markov models, pseudo-long-range-dependence, and criticism of trace based models. Proposes Markov Modulated Poisson Process model layered into a hierarchy of session->flow->packet. Contains 5 tuning parameters to fit different kinds of traffic or fit to specific traces.
 
 #### An Analytical Model of a BitTorrent Peer 
 * [link](http://www.telematica.polito.it/oldsite/courmayeur06/papers/02-A.1.2.pdf)
@@ -18,11 +18,11 @@
 
 #### Markov Models for Network-Behavior Modeling and Anonymization 
 * [link](http://www.cs.columbia.edu/~jebara/papers/cucs-029-11.pdf)
-* Summary
+* Time series models for network traffic behavior in order to group similar traffic. Grouped traffic can be anonymized by statistically mixing network data enough so that individuals in the group can only be identified as being a part of the group.
 
 #### Modelling data and voice traffic over IP networks using continuous-time Markov models 
 * [link](https://research.aston.ac.uk/portal/en/theses/modelling-data-and-voice-traffic-over-ip-networks-using-continuoustime-markov-models(ac0409c9-be09-40d9-ae16-6e515dbb85dc).html)
-* Summary
+* Begins with 2-state model of traffic, increases in complexity to n-state models with poisson and non-poisson statistics. Gives a gaussian markov model which fits measured IP traffic. Goes over significance of 2nd order density statistics. Provides ON-OFF model for VoIP traffic.
 
 #### Traffic Analysis of the HTTP Protocol over TLS 
 * [link](http://www0.cs.ucl.ac.uk/staff/G.Danezis/papers/TLSanon.pdf)
