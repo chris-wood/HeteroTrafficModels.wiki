@@ -14,7 +14,8 @@
 
 #### TCP Traffic Classification Using Markov Models 
 * [pdf](https://github.com/chris-wood/HeteroTrafficModels/blob/master/References/TCP%20Traffic%20Classification%20Using%20Markov%20Models.pdf?raw=true)
-* Summary
+* Observable Markov model for determining traffic patterns (may be encrypted) -> applications. Each markov state represents a concrete attribute (payload length, packet direction, connection position). 
+
 
 #### A joint parametric prediction model for wireless internet traffic using Hidden Markov Model
 * [pdf](https://github.com/chris-wood/HeteroTrafficModels/blob/master/References/A%20joint%20parametric%20prediction%20model%20for%20wireless%20internet%20traffic%20using%20Hidden%20Markov%20Model.pdf?raw=true)
