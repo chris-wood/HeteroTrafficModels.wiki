@@ -42,7 +42,7 @@
 
 #### Analysis and Modeling of Voice over IP Traffic in the Real Network 
 * [link](https://github.com/chris-wood/HeteroTrafficModels/blob/master/References/Analysis%20and%20Modeling%20of%20Voice%20over%20IP%20Traffic%20in%20the%20Real%20Network.pdf?raw=true)
-* Summary
+* More nuanced markov model, adds "long burst" for long background noise transmission, and still has "normal speech" and "long silence". Talkspurt/silent exponential dropoffs work well for english, japanese, and italian but not thai.
 
 
 # Web
@@ -64,7 +64,7 @@
 
 #### Three-dimensional absorbing Markov chain model for video streaming over IEEE 802.11 wireless networks
 * [pdf](https://github.com/chris-wood/HeteroTrafficModels/blob/master/References/Three-dimensional%20absorbing%20Markov%20chain%20model%20for%20video%20streaming%20over%20IEEE%20802.11%20wireless%20networks.pdf?raw=true)
-* Summary
+* Markov chain model to represent packet transmission time when ARQ+FEC is used for media transmission. Adjust the FEC params to achieve higher video quality and reduce network overhead. The 2D previous version of this markov model is in "Video streaming over wireless packet networks: an occupancy-based rate adaptation perspective" (Hassan, Krunz). A markov chain is absorbing if there exists a state where once there you cannot leave and you can reach there from every other state. 
 
 #### A two-level Markov model for packet loss in UDP/IP-based real-time video applications targeting residential users
 * [pdf](https://github.com/chris-wood/HeteroTrafficModels/blob/master/References/A%20two-level%20Markov%20model%20for%20packet%20loss%20in%20UDP+IP-based%20real-time%20video%20applications%20targeting%20residential%20users.pdf?raw=true)
