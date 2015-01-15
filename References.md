@@ -68,7 +68,7 @@
 
 #### A two-level Markov model for packet loss in UDP/IP-based real-time video applications targeting residential users
 * [pdf](https://github.com/chris-wood/HeteroTrafficModels/blob/master/References/A%20two-level%20Markov%20model%20for%20packet%20loss%20in%20UDP+IP-based%20real-time%20video%20applications%20targeting%20residential%20users.pdf?raw=true)
-* Summary
+* Packet loss at the final hop to residential is not well studied. Through experimentation, current markov/gilbert models do not properly match the real world. New 2-level markov model.
 
 #### A Model for TCP-based Video Streaming
 * [pdf](https://github.com/chris-wood/HeteroTrafficModels/blob/master/References/A%20Model%20for%20TCP-based%20Video%20Streaming.pdf?raw=true)
