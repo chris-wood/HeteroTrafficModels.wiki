@@ -2,11 +2,11 @@
 
 #### Markov Analysis of Selective Repeat Type II Hybrid ARQ Using Block Codes 
 * [pdf](https://github.com/chris-wood/HeteroTrafficModels/blob/master/References/Markov%20Analysis%20of%20Selective%20Repeat%20Type%20II%20Hybrid%20ARQ%20Using%20Block%20Codes.pdf?raw=true)
-* Summary
+* Combines ARQ and FEC. Creates bins, where errors tolerated accumulate and retransmission occurs when errors rise above a threshold in one of these bins.
 
 #### Performance Analysis of the IEEE 802.11 Distributed Coordination Function 
 * [pdf](https://github.com/chris-wood/HeteroTrafficModels/blob/master/References/Performance%20Analysis%20of%20the%20IEEE%20802.11%20Distributed%20Coordination%20Function.pdf?raw=true)
-* Summary
+* 2d Markov network, each row is a countdown, the first column of these rows is the actual send packet state.
 
 #### Markov Models for Network-Behavior Modeling and Anonymization 
 * [pdf](https://github.com/chris-wood/HeteroTrafficModels/blob/master/References/Markov%20Models%20for%20Network-Behavior%20Modeling%20and%20Anonymization.pdf?raw=true)
@@ -72,11 +72,11 @@
 
 #### A Model for TCP-based Video Streaming
 * [pdf](https://github.com/chris-wood/HeteroTrafficModels/blob/master/References/A%20Model%20for%20TCP-based%20Video%20Streaming.pdf?raw=true)
-* Summary
+* Stop-and-wait and continuous play and dropping packets both have downsides in TCP video streaming. Markov model looks at performance in different situations in order to suggest when to use each.
 
 #### Modeling, Simulation and Analysis of Video Streaming Errors in Wireless Wideband Access Networks
 * [pdf](https://github.com/chris-wood/HeteroTrafficModels/blob/master/References/Modeling,%20Simulation%20and%20Analysis%20of%20Video%20Streaming%20Errors%20in%20Wireless%20Wideband%20Access%20Networks.pdf?raw=true)
-* 
+* Modeling via bit error rate, packet error rate, and burst error length. Evaluate PSNR and MOS values for quality post decode and then also post network traversed decode.
 
 #### Modeling an Adaptive-Rate Video-Streaming Service Using Markov-Rewards Models
 * [pdf](https://github.com/chris-wood/HeteroTrafficModels/blob/master/References/Modeling%20an%20Adaptive-Rate%20Video-Streaming%20Service%20Using%20Markov-Rewards%20Models.pdf?raw=true)
