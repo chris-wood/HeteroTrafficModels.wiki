@@ -80,7 +80,7 @@
 
 #### Modeling an Adaptive-Rate Video-Streaming Service Using Markov-Rewards Models
 * [pdf](https://github.com/chris-wood/HeteroTrafficModels/blob/master/References/Modeling%20an%20Adaptive-Rate%20Video-Streaming%20Service%20Using%20Markov-Rewards%20Models.pdf?raw=true)
-* Summary
+* Use Markov-Reward-Chain to measure the QoS of an adaptive rate VoD. Reserve higher priority channels for the lower quality streams, then layer higher quality streams on top of this. 
 
 
 # Other
