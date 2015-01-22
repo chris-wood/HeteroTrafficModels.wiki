@@ -85,6 +85,19 @@
 * [pdf](https://github.com/chris-wood/HeteroTrafficModels/blob/master/References/Modeling%20an%20Adaptive-Rate%20Video-Streaming%20Service%20Using%20Markov-Rewards%20Models.pdf?raw=true)
 * Use Markov-Reward-Chain to measure the QoS of an adaptive rate VoD. Reserve higher priority channels for the lower quality streams, then layer higher quality streams on top of this. 
 
+#### Efficient Traffic Prediction Algorithm of Multimedia Traffic for Scheduling the Wireless Network Resources
+* [link](http://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=4382119)
+* Describes MPEG4 VBR encoding with IBBPBBPBBPBB GOP (group-of-picture) pattern. I (itra) frames, standalone. P (predictive) frames, reference motion data in previous I or P frames. B (bidirectional-predictive) frames reference either the previous or next I or P frame. The size of each of these frames is estimated by using cubic splines. 
+
+#### MPEG-4 and H.263 video traces for network performance evaluation
+* [link](http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.120.375)
+* [traces](http://www-tkn.ee.tu-berlin.de/research/trace/trace.html)
+* Provides frame size traces for various qualities of encoding of different movies.
+
+#### Video Traces for Network Performance Evaluation
+* [link](http://trace.eas.asu.edu/publications/H264_QuRefMay09.pdf)
+* [traces](http://trace.eas.asu.edu/tracemain.html)
+* H.265, H.264, and other traces of video.
 
 # Other
 
