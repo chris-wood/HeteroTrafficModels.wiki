@@ -89,6 +89,18 @@
 * [link](http://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=4382119)
 * Describes MPEG4 VBR encoding with IBBPBBPBBPBB GOP (group-of-picture) pattern. I (itra) frames, standalone. P (predictive) frames, reference motion data in previous I or P frames. B (bidirectional-predictive) frames reference either the previous or next I or P frame. The size of each of these frames is estimated by using cubic splines. 
 
+#### A Markov Modified Model of H.264 VBR Video Traffic
+* 
+
+#### H.264 Scalable Video over Finite-State Markov Chain Wireless Channels
+* 
+
+#### Markov Model of H.264 Video Sources Performing Bit-Rate Switching
+* 
+
+#### Efficient Traffic Prediction Algorithm of Multimedia Traffic for Scheduling the Wireless Network Resources
+*
+
 #### MPEG-4 and H.263 video traces for network performance evaluation
 * [link](http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.120.375)
 * [traces](http://www-tkn.ee.tu-berlin.de/research/trace/trace.html)
