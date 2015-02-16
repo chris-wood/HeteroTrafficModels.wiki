@@ -59,3 +59,11 @@
     * source/dest key: use the helper functions to generate these keys based on what states you are going from/to
     * Probability from `[0,1]`
     * Transition type used in the simulator. Transitions INTO collapsible states are always of type Collapsible, and when collapsing them, the parent will always take on the type of the OUTWARD transition from the collapsible state.
+
+### Simulation
+* `dcf_multinode_simulator.m`
+* Takes the transition tables as inputs, and advances time in locksteps
+* Looks at the transition type to determine success/fail at each step
+* If multiple nodes are attempting to transmit at the same time, it will force them into a fail state
+    * It uses a secondary transition table where the failure rate of transmissions is 100% for this
+    * It recalculates the probability from the starting state given that it knows it's going to fail
